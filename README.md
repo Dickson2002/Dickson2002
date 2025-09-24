@@ -2,8 +2,6 @@
 
 I'm an aspiring frontend developer currently learning through the ALX program, passionate about building websites that are not just visually stunning but deliver measurable results. My journey into software engineering began with a desire to become a solution provider for meaningful causes.
 
-With a background in graphic design, I bring a strong visual sensibility to my development work. I'm specializing in creating user-centric web experiences that help impact-driven businesses and organizations achieve their goals and make a difference in the world.
-
 ## 🛠️ Technical Skills
 
 *Languages:* HTML5, CSS3, JavaScript  
@@ -32,11 +30,11 @@ Converting UI/UX designs into functional web pages.
 
 ## 📫 Let's Connect
 
-- *Email:* [samwagura@gmail.com](mailto:samwagura@gmail.com)
-- *LinkedIn:* [Samuel Wagura](https://www.linkedin.com/in/samwagura/)
-- *Twitter:* [@samwagura](https://x.com/samwagura)
-- *GitHub:* [@samwagura](https://github.com/samwagura)
+- *Email:* [dickson@gmail.com](mailto:dicksonomondi8550@gmail.com)
+- *LinkedIn:* [Dickson Omondi]([https://www.linkedin.com/in/dickson/](https://www.linkedin.com/in/dickson-omondi-836455369/))
+- *GitHub:* [@Dickson2002](https://github.com/Dickson2002) 
 
 ---
 
-⭐ From [samwagura](https://github.com/samwagura) with passion for creating web solutions that make a difference.
+⭐ From [Dickson2002
+]((https://github.com/Dickson2002)) with passion for creating web solutions that make a difference.
